@@ -1,3 +1,15 @@
+.Input {
+  width: 100%;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  padding: 0.75rem 1rem;
+  outline: none;
+}
+
+.Input:focus {
+  border-color: #2563eb;
+}
+
 @import "tailwindcss";
 
 :root {
