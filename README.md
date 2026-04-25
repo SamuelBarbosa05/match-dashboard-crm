@@ -1,36 +1,83 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Match Dashboard CRM
 
-## Getting Started
+Modern B2B CRM dashboard developed with a focus on performance, clean architecture and user experience.
 
-First, run the development server:
+## 🔗 Live Demo
+> Deploy on Vercel (add your link here)
+
+## 📌 Overview
+Match Dashboard CRM is a commercial management platform inspired by modern SaaS products, built to simulate real-world B2B sales workflows.
+
+The application allows visualization of leads, commercial metrics and pipeline performance through a clean and professional interface.
+
+Designed as a portfolio project aligned with market requirements for modern Front-End Engineering roles.
+
+---
+
+## ✨ Features
+
+✅ Authentication UI (Fake Login)  
+✅ Commercial Dashboard  
+✅ KPI Cards (Revenue / Conversion / Leads)  
+✅ Lead Search  
+✅ Filter by Status  
+✅ Sales Performance Chart  
+✅ Modal for New Lead Creation  
+✅ Internal API Routes  
+✅ Data Fetching with React Query  
+✅ Responsive Layout  
+✅ Professional SaaS UI  
+
+---
+
+## 🛠 Tech Stack
+
+- :contentReference[oaicite:0]{index=0}
+- :contentReference[oaicite:1]{index=1}
+- :contentReference[oaicite:2]{index=2}
+- :contentReference[oaicite:3]{index=3}
+- REST API
+- Recharts
+- Lucide Icons
+
+---
+
+## 🧠 Technical Highlights
+
+### Front-End Architecture
+- Component-based structure
+- Reusable UI patterns
+- Client-side state management
+- Responsive-first design
+- Modern routing architecture
+
+### Data Layer
+- API consumption using React Query
+- Loading states
+- Query caching
+- Async state handling
+
+### UI/UX
+- Clean SaaS-inspired interface
+- Business-focused dashboard
+- Premium visual hierarchy
+- Optimized usability
+
+---
+
+## 📂 Project Structure
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+app/
+ ├── api/
+ │   └── leads/
+ ├── dashboard/
+ ├── layout.tsx
+ ├── page.tsx
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+components/
+ ├── Sidebar.tsx
+ ├── SalesChart.tsx
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+data/
+ └── leads.ts
