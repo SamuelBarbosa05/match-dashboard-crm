@@ -3,7 +3,7 @@
 Modern B2B CRM dashboard developed with a focus on performance, clean architecture and user experience.
 
 ## 🔗 Live Demo
-> Deploy on Vercel (add your link here)
+> Deploy on Vercel [(add your link here)](https://match-dashboard-crm.vercel.app/)
 
 ## 📌 Overview
 Match Dashboard CRM is a commercial management platform inspired by modern SaaS products, built to simulate real-world B2B sales workflows.
@@ -32,13 +32,13 @@ Designed as a portfolio project aligned with market requirements for modern Fron
 
 ## 🛠 Tech Stack
 
-- :contentReference[oaicite:0]{index=0}
-- :contentReference[oaicite:1]{index=1}
-- :contentReference[oaicite:2]{index=2}
-- :contentReference[oaicite:3]{index=3}
+- Next.js
+- TypeScript
+- Tailwind CSS
+- TanStack Query / React Query
 - REST API
 - Recharts
-- Lucide Icons
+- Lucide React
 
 ---
 
